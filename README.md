@@ -85,6 +85,6 @@ A method returns `null` or an empty list when the API has no result. For every o
 
 ## Other languages
 
-[Go](https://github.com/disable-0001/barcodes-gg-go), [PHP](https://github.com/disable-0001/barcodes-gg-php), [Ruby](https://github.com/disable-0001/barcodes-gg-ruby), [Rust](https://github.com/disable-0001/barcodes-gg-rust), [TypeScript](https://github.com/Murked/barcodes-js-sdk), [Python and Node.js examples](https://github.com/disable-0001/ebay-sold-prices-api), [MCP server for Claude, ChatGPT and Cursor](https://github.com/disable-0001/barcodes-gg-mcp).
+[Python](https://github.com/disable-0001/barcodes-gg-python), [Ruby](https://github.com/disable-0001/barcodes-gg-ruby), [Go](https://github.com/disable-0001/barcodes-gg-go), [Rust](https://github.com/disable-0001/barcodes-gg-rust), [PHP](https://github.com/disable-0001/barcodes-gg-php), [TypeScript](https://github.com/Murked/barcodes-js-sdk), [MCP server for Claude, ChatGPT and Cursor](https://github.com/disable-0001/barcodes-gg-mcp).
 
 MIT license. The marketplace names belong to their owners. Barcodes.gg is not connected to them.
