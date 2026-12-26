@@ -1,0 +1,23 @@
+name: barcodes_gg
+description: Barcode lookup (UPC, EAN, GTIN) for sneakers and streetwear, resale prices per size and eBay sold prices. GTIN functions work offline.
+version: 0.1.0
+homepage: https://barcodes.gg/barcode-lookup-api
+repository: https://github.com/disable-0001/barcodes-gg-dart
+issue_tracker: https://github.com/disable-0001/barcodes-gg-dart/issues
+documentation: https://barcodes.gg/guide/docs/introduction/
+topics:
+  - barcode
+  - upc
+  - gtin
+  - ebay
+  - sneakers
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  http: ^1.0.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.24.0
